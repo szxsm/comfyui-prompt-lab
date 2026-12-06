@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立打分台 · 提示词实验台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10151d;color:#e0e8f4;font:15px/1.6 system-ui,sans-serif}main{max-width:1300px;margin:auto;padding:24px}h1{margin:0;font-size:24px}header,nav,.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:14px}button,select,input::file-selector-button{font:inherit;color:inherit;background:#222e3d;border:1px solid #405167;padding:5px 12px;border-radius:6px;cursor:pointer}button:disabled{opacity:.5}button[aria-pressed=true]{background:#156652;color:white}a{color:#9aceff}section{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}article{background:#18212d;border:1px solid #2e3e51;border-radius:10px;padding:12px;min-width:0}article img{display:block;width:100%;height:230px;object-fit:contain;background:#10151d;cursor:zoom-in}article p{margin:8px 0;overflow-wrap:anywhere}details{color:#b8c6d8}pre,output{white-space:pre-wrap;overflow-wrap:anywhere}output{display:block;color:#ffcf8c;margin-bottom:10px}dialog{background:#111922;color:white;max-width:95vw;border:1px solid #657890}dialog img{display:block;max-width:86vw;max-height:80vh}label{display:inline-flex;gap:5px}
+</style>
+<main><header><h1>独立打分台</h1><a href="prompt-lab.html">实验台</a></header>
+<nav><select id="experiments" aria-label="选择历史实验"></select><button id="refresh">刷新实验</button><label><input id="unrated" type="checkbox">只看未评分</label><label><input id="preferred" type="checkbox">只看优选</label></nav>
+<div class="actions"><button id="imp">导入实验 ZIP</button><input hidden id="file" type="file" accept=".zip"><button id="exp">导出完整实验</button><button id="analysis">导出分析 JSON</button><button id="sample">载入示例实验</button></div>
+<output id="message" role="status"></output><p id="summary"></p><section id="cards"></section><button id="more" hidden>显示更多</button>
+<dialog id="zoom"><button onclick="this.parentNode.close()">关闭</button><img alt="实验原图"></dialog></main>
+<script src="lab-zip.js"></script><script src="lab-archive.js"></script><script src="score.js"></script></html>

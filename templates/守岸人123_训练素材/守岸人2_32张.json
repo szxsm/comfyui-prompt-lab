@@ -1,0 +1,66 @@
+{
+  "app": "promptlab",
+  "version": 3,
+  "ckpt": "waiIllustriousSDXL_v160.safetensors",
+  "loras": [
+    {
+      "name": "守岸人\\2\\shorekeeper_illustrious-000020.safetensors",
+      "strength": 0.8
+    }
+  ],
+  "scene": "masterpiece, best quality, amazing quality, shorekeeper \\(wuthering waves\\), 1girl, solo, very long hair, blue hair, purple eyes, butterfly hair ornament, {服装}, full body, standing, {拍摄角度}, courtyard, soft daylight",
+  "negative": "lowres, worst quality, low quality, blurry, jpeg artifacts, overexposed, bad anatomy, bad hands, extra fingers, missing fingers, extra limbs, multiple girls, duplicate, watermark, signature, text, nsfw, see-through clothing",
+  "slots": [
+    {
+      "name": "服装",
+      "mode": "single",
+      "words": "white layered dress, veil, detached sleeves, white sandals\nblack evening gown, gold jewelry, black heels\nnavy blazer, white shirt, plaid pleated skirt, loafers\ncream knit sweater, blue jeans, ankle boots\nteal tracksuit, white sneakers\nblue floral kimono, obi, geta\ndenim overalls, striped t-shirt, canvas sneakers\ncamel trench coat, black turtleneck, dark trousers, leather boots",
+      "enabled": true,
+      "allowEmpty": false
+    },
+    {
+      "name": "拍摄角度",
+      "mode": "single",
+      "words": "from front, facing viewer\nthree-quarter view, body turned slightly to the side\nfrom side, profile\nfrom behind, facing away",
+      "enabled": true,
+      "allowEmpty": false
+    }
+  ],
+  "slotPos": "placeholder",
+  "w": 1024,
+  "h": 1536,
+  "steps": "28",
+  "cfg": "5.0",
+  "sampler": "euler_ancestral",
+  "scheduler": "normal",
+  "seed": "8000",
+  "seedMode": "fixed",
+  "seedSet": [
+    8000
+  ],
+  "repeat": 1,
+  "stripWords": "",
+  "scenes": [],
+  "ext": {
+    "quality": {
+      "mode": "off",
+      "idx": 0
+    },
+    "positive": {
+      "mode": "off",
+      "idx": 0
+    },
+    "winner": {
+      "mode": "off",
+      "idx": 0
+    },
+    "negative": {
+      "mode": "off",
+      "idx": 0
+    }
+  },
+  "extExcl": {},
+  "extReplace": false,
+  "extLocalTemplate": "",
+  "autoScore": false
+}

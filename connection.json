@@ -1,0 +1,9 @@
+{
+  "comfy_url": "http://127.0.0.1:8188",
+  "port": 8190,
+  "pickscore_path": "models/pickscore/PickScore_v1",
+  "comfy_root": "",
+  "downloads_dir": "",
+  "collect_downloads": false,
+  "hardware_monitor": false
+}

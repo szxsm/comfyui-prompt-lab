@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+备份/
+本轮截图/
+导出/
+私人实验/
+*.safetensors
+*.ckpt
+*.pth
+*.pem
+*.key

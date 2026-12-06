@@ -1,0 +1,43 @@
+Studio lighting
+lens flare
+reality ray tracing
+frontlight
+sidelight
+backlight
+backlighting
+rim light
+strong rim light
+god rays
+light rays
+ambient light
+Volumetric Lighting
+glowing neon lights
+metallic luster
+moody lighting
+Tyndall effect
+light leaks
+background light
+available light
+
+我觉得值得重点测试的组合
+方向光组合
+- sidelight + rim light
+- backlight + strong rim light
+- frontlight + ambient light
+- backlighting + moody lighting
+电影感组合
+- Studio lighting + rim light
+- moody lighting + backlight
+- cinematic（如果后续考虑加入）+ sidelight
+体积光组合
+- god rays + Volumetric Lighting
+- light rays + Tyndall effect
+- backlight + god rays
+氛围组合
+- glowing neon lights + moody lighting
+- light leaks + lens flare
+- ambient light + available light
+渲染/材质组合
+- reality ray tracing + metallic luster
+- Studio lighting + metallic luster
+- sidelight + metallic luster

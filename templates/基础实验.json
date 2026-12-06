@@ -1,0 +1,45 @@
+{
+  "app": "promptlab",
+  "version": 3,
+  "ckpt": "",
+  "loras": [],
+  "w": 512,
+  "h": 512,
+  "steps": "20",
+  "cfg": "5",
+  "sampler": "euler",
+  "scheduler": "normal",
+  "seed": "42",
+  "seedMode": "fixed",
+  "repeat": 1,
+  "scene": "ceramic sphere, neutral background, {光线}",
+  "negative": "text, watermark",
+  "slotPos": "placeholder",
+  "slots": [
+    {
+      "name": "光线",
+      "mode": "single",
+      "words": "light from left\nlight from right",
+      "allowEmpty": false,
+      "enabled": true
+    }
+  ],
+  "ext": {
+    "positive": {
+      "mode": "off",
+      "idx": 0
+    },
+    "negative": {
+      "mode": "off",
+      "idx": 0
+    },
+    "quality": {
+      "mode": "off",
+      "idx": 0
+    },
+    "winner": {
+      "mode": "off",
+      "idx": 0
+    }
+  }
+}
